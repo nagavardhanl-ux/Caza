@@ -12,6 +12,7 @@
   --surface-hex: hsl(222 47% 4%);
   --cyan-hex: #23D0E7;
   --red-hex: #D74242;
+  --red-fill: #CC3B3B; /* solid red behind white text: 4.9:1 */
   --text-white: #FFFFFF;
   --text-muted: #9AA1AC;
 
@@ -178,13 +179,13 @@ h3 {
 }
 
 .btn-primary {
-  background-color: var(--red-hex);
+  background-color: var(--red-fill);
   color: #FFFFFF;
   box-shadow: var(--glow-red);
 }
 
 .btn-primary:hover {
-  background-color: #c23737;
+  background-color: #B53131;
 }
 
 .btn-secondary {
@@ -355,14 +356,14 @@ h3 {
   font-size: 13px;
   font-weight: 600;
   border-radius: var(--radius-pill);
-  background: var(--red-hex);
+  background: var(--red-fill);
   color: #FFFFFF;
   box-shadow: var(--glow-red);
   transition: background-color 0.2s ease;
 }
 
 .btn-header-demo:hover {
-  background: #c23737;
+  background: #B53131;
 }
 
 .mobile-menu-btn {
@@ -2401,7 +2402,7 @@ main section { padding: 72px 0; }
   width: 18px;
   height: 18px;
   border-radius: 50%;
-  background: var(--red-hex);
+  background: var(--red-fill);
   color: #FFFFFF;
   font-size: 11px;
   font-weight: 700;
@@ -2413,7 +2414,7 @@ main section { padding: 72px 0; }
   font-family: var(--font-display);
   font-size: 15px;
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.3);
+  color: #7D838C;
   padding-top: 2px;
   transition: color 0.25s ease;
 }
