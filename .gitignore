@@ -1,0 +1,6 @@
+# Platform screenshots (contain real lead data)
+*.pdf
+
+# Local backups and tooling
+_backup_v1/
+.claude/
